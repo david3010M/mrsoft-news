@@ -2517,9 +2517,38 @@
                         "type": "string",
                         "example": "News description"
                     },
+                    "imagen_referencia": {
+                        "type": "string",
+                        "example": "https://develop.garzasoft.com/storage/logo.png"
+                    },
+                    "flyer_bienvenida": {
+                        "type": "string",
+                        "example": "https://develop.garzasoft.com/storage/logo.png"
+                    },
+                    "flyer_informativo": {
+                        "type": "string",
+                        "example": "https://develop.garzasoft.com/storage/logo.png"
+                    },
                     "type": {
                         "type": "string",
                         "example": "News description"
+                    },
+                    "comment": {
+                        "properties": {
+                            "text": {
+                                "type": "string",
+                                "example": "News description"
+                            },
+                            "author": {
+                                "type": "string",
+                                "example": "News description"
+                            },
+                            "position": {
+                                "type": "string",
+                                "example": "News description"
+                            }
+                        },
+                        "type": "object"
                     },
                     "departments": {
                         "$ref": "#/components/schemas/DepartmentResourceCollection"

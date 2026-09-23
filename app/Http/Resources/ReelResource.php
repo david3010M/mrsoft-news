@@ -29,7 +29,7 @@ class ReelResource extends JsonResource
             'id' => $this->id,
             'title' => $this->title,
             'description' => $this->description,
-            'video' => media_url($this->video),
+            'video' => $this->video ? asset('storage/' . $this->video) : null,
         ];
     }
 }
